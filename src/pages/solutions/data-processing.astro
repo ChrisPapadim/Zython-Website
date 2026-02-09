@@ -1,0 +1,96 @@
+---
+import { Container, TextSection } from '@components/bw-components';
+import Layout from '../../layouts/Page.astro';
+import HeroSection from '../../components/sections/heros/HeroSection.astro';
+
+const seo = {
+	title: 'Data Processing | Zython',
+	description: 'Secure and efficient AI-powered data processing solutions for government agencies.',
+};
+---
+
+<Layout {seo}>
+	<HeroSection>
+		<div slot="text-container">
+			<h1>Data Processing</h1>
+			<p>
+				Secure and efficient data processing solutions designed to handle sensitive government 
+				information with the highest standards of security and compliance. Zython's AI-powered 
+				data processing platform ensures your agency can handle large volumes of data while 
+				maintaining security and regulatory compliance.
+			</p>
+		</div>
+		<picture slot="image-container">
+			<source srcset="/assets/images/bw/solutions/data-processing.webp" type="image/webp">
+			<img
+				src="/assets/images/bw/solutions/data-processing.png"
+				alt="Data Processing Solutions"
+				id="data-processing-hero-image"
+			/>
+		</picture>
+	</HeroSection>
+	
+	<Container>
+		<TextSection narrow>
+			<h2>Secure Government Data Processing</h2>
+			<p>
+				Government agencies handle vast amounts of sensitive data daily. Zython's data processing 
+				solutions use artificial intelligence to automate and optimize data workflows while 
+				ensuring the highest levels of security and compliance with federal regulations.
+			</p>
+			<p>
+				Our platform can process structured and unstructured data from multiple sources, 
+				automatically classify and organize information, and prepare it for analysis or 
+				archival - all while maintaining strict security protocols.
+			</p>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection>
+			<h2>Key Features</h2>
+			<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+				<div>
+					<h3>Automated Data Classification</h3>
+					<p>AI automatically classifies and categorizes data according to sensitivity levels and compliance requirements.</p>
+				</div>
+				<div>
+					<h3>High-Volume Processing</h3>
+					<p>Process millions of records efficiently with our scalable cloud-based infrastructure.</p>
+				</div>
+				<div>
+					<h3>Data Quality Assurance</h3>
+					<p>Automated validation and quality checks ensure data integrity throughout the processing pipeline.</p>
+				</div>
+				<div>
+					<h3>Encryption & Security</h3>
+					<p>End-to-end encryption and government-grade security protocols protect sensitive information at every stage.</p>
+				</div>
+			</div>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection narrow>
+			<h2>Use Cases</h2>
+			<ul style="line-height: 2;">
+				<li>Citizen record processing and management</li>
+				<li>Document digitization and archival</li>
+				<li>Financial transaction processing</li>
+				<li>Regulatory compliance data preparation</li>
+				<li>Multi-source data integration</li>
+				<li>Legacy system data migration</li>
+			</ul>
+		</TextSection>
+	</Container>
+</Layout>
+
+<style>
+	#data-processing-hero-image {
+		width: 100%;
+		height: 100%;
+		max-height: 80vh;
+		object-fit: cover;
+		border-radius: var(--theme-shape-radius);
+	}
+</style>

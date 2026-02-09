@@ -1,10 +1,10 @@
 {
-	"name": "odyssey-theme",
-	"version": "3.1.0",
-	"private": false,
+	"name": "bw-ai-website",
+	"version": "1.0.0",
+	"private": true,
 	"repository": {
 		"type": "git",
-		"url": "git@github.com:treefarmstudio/odyssey-theme"
+		"url": ""
 	},
 	"scripts": {
 		"dev": "astro dev",

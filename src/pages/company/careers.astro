@@ -1,0 +1,87 @@
+---
+import { Container, TextSection } from '@components/bw-components';
+import Layout from '../../layouts/Page.astro';
+import HeroSection from '../../components/sections/heros/HeroSection.astro';
+
+const seo = {
+	title: 'Careers | Zython',
+	description: 'Join the Zython team and help transform government agencies with cutting-edge AI solutions.',
+};
+---
+
+<Layout {seo}>
+	<HeroSection>
+		<div slot="text-container">
+			<h1>Careers at Zython</h1>
+			<p>
+				Join our team of AI experts and government technology specialists. At Zython, we're building 
+				the future of government technology, and we're looking for talented individuals who share 
+				our passion for innovation and public service.
+			</p>
+		</div>
+		<picture slot="image-container">
+			<img
+				src="/images/nasa-Q1p7bh3SHj8-unsplash.jpg"
+				alt="Zython Careers"
+				id="careers-hero-image"
+			/>
+		</picture>
+	</HeroSection>
+	
+	<Container>
+		<TextSection narrow>
+			<h2>Why Work at Zython?</h2>
+			<p>
+				Zython offers a unique opportunity to work at the intersection of cutting-edge AI technology 
+				and public service. Our team members work on meaningful projects that directly impact 
+				government agencies and the citizens they serve.
+			</p>
+			<p>
+				We're committed to creating an inclusive, collaborative environment where innovation thrives 
+				and every team member can make a significant impact. If you're passionate about AI, 
+				technology, and making a difference in government, Zython is the place for you.
+			</p>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection>
+			<h2>Open Positions</h2>
+			<div style="display: grid; gap: 2rem; margin-top: 2rem;">
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>AI Solutions Engineer</h3>
+					<p>Design and implement AI solutions for government agencies. Requires experience with machine learning, government technology, and security compliance.</p>
+				</div>
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Government Technology Consultant</h3>
+					<p>Work directly with government agencies to understand their needs and design custom AI solutions. Strong communication and government sector experience required.</p>
+				</div>
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Security & Compliance Specialist</h3>
+					<p>Ensure our solutions meet all federal security and compliance requirements. Deep knowledge of FISMA, FedRAMP, and NIST frameworks essential.</p>
+				</div>
+			</div>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection narrow>
+			<h2>How to Apply</h2>
+			<p>
+				Interested in joining our team? Send your resume and cover letter to 
+				<a href="mailto:careers@zython.com">careers@zython.com</a> or 
+				<a href="/company/contact">contact us</a> to learn more about current opportunities.
+			</p>
+		</TextSection>
+	</Container>
+</Layout>
+
+<style>
+	#careers-hero-image {
+		width: 100%;
+		height: 100%;
+		max-height: 80vh;
+		object-fit: cover;
+		border-radius: var(--theme-shape-radius);
+	}
+</style>

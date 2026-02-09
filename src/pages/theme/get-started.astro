@@ -1,44 +1,43 @@
 ---
 import {Icon} from 'astro-icon/components';
-import { Button, Container, TextCardSection } from '@components/odyssey-theme';
+import { Button, Container, TextCardSection } from '@components/bw-components';
 import Layout from '../../layouts/Page.astro';
 
 const seo = {
-	title: 'Get Started using the Astro Odyssey Theme',
-	description: 'Get started on how to setup and use this Astro theme.',
+	title: 'Get Started | Zython AI',
+	description: 'Get started with Zython AI solutions for government agencies.',
 };
 ---
 
 <Layout {seo}>
 	<Container>
 		<TextCardSection>
-			<h1>Get Started with Odyssey</h1>
+			<h1>Get Started with Zython</h1>
 			<div class="cta-buttons__container">
         <Button
-        href="https://github.com/treefarmstudio/odyssey-theme"
+        href="/company/contact"
         outlined
-        newTab
         customIcon
         >
-        Get Odyssey Theme
+        Contact Us
         <Fragment slot="icon">
           <Icon name="ic:baseline-launch" />
         </Fragment>
       </Button>
         <Button
-					href="/theme/theme-setup"
+					href="/solutions"
           customIcon
 					>
-          Theme Setup
+          Our Solutions
           <Fragment slot="icon">
             <Icon name="ic:baseline-chevron-right" />
           </Fragment>
 				</Button>
         <Button
-					href="/theme/customizing-odyssey"
+					href="/company/about"
           customIcon
 					>
-          Customizing Odyssey
+          About Zython
           <Fragment slot="icon">
             <Icon name="ic:baseline-chevron-right" />
           </Fragment>

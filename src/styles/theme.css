@@ -1,17 +1,17 @@
 :root {
-	/* Theme Colors */
-	--theme-primary: hsl(0, 0%, 0%);
-	--theme-primary-hover: hsl(0, 0%, 20%);
+	/* Theme Colors - Blue and White Branding */
+	--theme-primary: #60a5fa; /* Lighter blue for visibility on dark background */
+	--theme-primary-hover: #60a5fa;
 	--theme-on-primary: #fff;
 
-	--theme-bg: #fff;
-	--theme-on-bg: #000;
+	--theme-bg: transparent; /* Page uses gradient in global.css */
+	--theme-on-bg: #e2e8f0; /* Light text on dark gradient background */
 
-	--theme-surface-1: #f2f2f2;
-	--theme-on-surface-1: #000;
+	--theme-surface-1: #f1f5f9; /* Light blue-gray */
+	--theme-on-surface-1: #1e293b;
 
-	--theme-surface-2: #cce6d0;
-	--theme-on-surface-2: #000;
+	--theme-surface-2: var(--theme-primary); /* Same as primary blue */
+	--theme-on-surface-2: #ffffff;
 
 	/* Theme Shapes */
 	/* Set this to 0 if you want all of the rounded cards, images, etc to be straight edges */
@@ -38,20 +38,20 @@
 }
 
 [data-theme='default'] {
-	color-scheme: light;
-	/* Theme Colors */
-	--theme-primary: hsl(0, 0%, 0%);
-	--theme-primary-hover: hsl(0, 0%, 20%);
+	color-scheme: dark;
+	/* Theme Colors - Blue and White Branding */
+	--theme-primary: #60a5fa; /* Lighter blue for visibility on dark background */
+	--theme-primary-hover: #60a5fa;
 	--theme-on-primary: #fff;
 
-	--theme-bg: #fff;
-	--theme-on-bg: #000;
+	--theme-bg: transparent;
+	--theme-on-bg: #e2e8f0; /* Light text on dark gradient background */
 
-	--theme-surface-1: #f2f2f2;
-	--theme-on-surface-1: #000;
+	--theme-surface-1: #f1f5f9; /* Light blue-gray */
+	--theme-on-surface-1: #1e293b;
 
-	--theme-surface-2: #cce6d0;
-	--theme-on-surface-2: #000;
+	--theme-surface-2: var(--theme-primary); /* Same as primary blue */
+	--theme-on-surface-2: #ffffff;
 
 	/* Theme Shape */
 	/* Set this to 0 if you want all of the rounded cards, images, etc to be straight edges */
@@ -111,19 +111,18 @@
 }
 
 [data-theme='ocean'] {
-	/* Theme Colors */
-	/* Theme Colors */
-	--theme-primary: #1556ac;
-	--theme-primary-hover: #2569c3;
+	/* Theme Colors - Blue and White Variant */
+	--theme-primary: #1e3a8a;
+	--theme-primary-hover: #1e40af;
 	--theme-on-primary: hsl(0, 0%, 100%);
 
-	--theme-bg: #fafafa;
-	--theme-on-bg: #0c0d0d;
+	--theme-bg: #ffffff;
+	--theme-on-bg: #1e293b;
 
-	--theme-surface-1: #eef1f3;
-	--theme-on-surface-1: #0c0d0d;
+	--theme-surface-1: #e0e7ff;
+	--theme-on-surface-1: #1e293b;
 
-	--theme-surface-2: #072650;
+	--theme-surface-2: #3b82f6;
 	--theme-on-surface-2: #ffffff;
 }
 

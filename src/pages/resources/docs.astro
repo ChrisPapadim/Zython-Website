@@ -1,0 +1,93 @@
+---
+import { Container, TextSection } from '@components/bw-components';
+import Layout from '../../layouts/Page.astro';
+import HeroSection from '../../components/sections/heros/HeroSection.astro';
+
+const seo = {
+	title: 'Documentation | Zython AI',
+	description: 'Technical documentation and resources for Zython AI solutions.',
+};
+---
+
+<Layout {seo}>
+	<HeroSection>
+		<div slot="text-container">
+			<h1>Documentation</h1>
+			<p>
+				Comprehensive technical documentation for Zython AI solutions. Find guides, API references, 
+				integration instructions, and best practices to help you get the most out of our platform.
+			</p>
+		</div>
+		<picture slot="image-container">
+			<img
+				src="/images/nasa-Q1p7bh3SHj8-unsplash.jpg"
+				alt="Zython Documentation"
+				id="docs-hero-image"
+			/>
+		</picture>
+	</HeroSection>
+	
+	<Container>
+		<TextSection narrow>
+			<h2>Getting Started</h2>
+			<p>
+				Welcome to the Zython AI documentation. Whether you're a developer integrating our APIs, 
+				a system administrator configuring our platform, or a decision-maker evaluating our 
+				solutions, you'll find the information you need here.
+			</p>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection>
+			<h2>Documentation Sections</h2>
+			<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Quick Start Guide</h3>
+					<p>Get up and running with Zython AI solutions quickly. Step-by-step instructions for initial setup and configuration.</p>
+				</div>
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>API Reference</h3>
+					<p>Complete API documentation with endpoints, parameters, authentication, and example requests.</p>
+				</div>
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Integration Guides</h3>
+					<p>Learn how to integrate Zython AI solutions with your existing government systems and workflows.</p>
+				</div>
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Security & Compliance</h3>
+					<p>Security best practices, compliance guidelines, and information about meeting federal requirements.</p>
+				</div>
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Troubleshooting</h3>
+					<p>Common issues and solutions, error codes, and troubleshooting guides for technical problems.</p>
+				</div>
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Best Practices</h3>
+					<p>Recommended approaches, optimization tips, and best practices for using Zython AI solutions effectively.</p>
+				</div>
+			</div>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection narrow>
+			<h2>Need Help?</h2>
+			<p>
+				Can't find what you're looking for? Our support team is here to help. 
+				<a href="/resources/support">Contact support</a> or 
+				<a href="/company/contact">reach out to our team</a> for assistance.
+			</p>
+		</TextSection>
+	</Container>
+</Layout>
+
+<style>
+	#docs-hero-image {
+		width: 100%;
+		height: 100%;
+		max-height: 80vh;
+		object-fit: cover;
+		border-radius: var(--theme-shape-radius);
+	}
+</style>

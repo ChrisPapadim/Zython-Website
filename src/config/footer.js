@@ -1,42 +1,32 @@
 export const footerSocials = [
   {
+    name: 'LinkedIn',
+    url: 'https://linkedin.com/company/zython',
+    icon: "mdi:linkedin",
+  },
+  {
     name: 'Twitter',
-    url: 'https://twitter.com/jaydanurwin',
+    url: 'https://twitter.com/zython',
     icon: "mdi:twitter",
-  },
-  {
-    name: 'Youtube',
-    url: 'https://youtube.com/@jaydanurwin',
-    icon: "mdi:youtube",
-  },
-  {
-    name: 'Github',
-    url: 'https://github.com/jaydanurwin',
-    icon: "mdi:github",
-  },
-  {
-    name: 'Discord',
-    url: 'https://astro.build/chat',
-    icon: "ic:baseline-discord",
   },
 ]
 
 export const footerLists = [
 	{
-		title: 'Landing Pages',
+		title: 'Solutions',
 		items: [
 			{
-				title: 'Landing Page 1',
-				slug: '/landing-pages/landing-1',
+				title: 'AI Analytics',
+				slug: '/solutions/analytics',
 			},
 			{
-				title: 'Landing Page 2',
-				slug: '/landing-pages/landing-2',
+				title: 'Data Processing',
+				slug: '/solutions/data-processing',
 			},
-      // {
-			// 	title: 'Landing Page 3',
-			// 	slug: '/landing-pages/landing-3',
-			// },
+			{
+				title: 'Security & Compliance',
+				slug: '/solutions/security',
+			},
 		],
 	},
 	{
@@ -47,34 +37,13 @@ export const footerLists = [
 				slug: '/company/about',
 			},
 			{
-				title: 'Blog',
-				slug: '/blog',
-			},
-			{
 				title: 'Contact',
 				slug: '/company/contact',
 			},
-		],
-	},
-	{
-		title: 'Theme',
-		items: [
 			{
-				title: 'Get Started',
-				slug: '/theme/get-started',
+				title: 'Careers',
+				slug: '/company/careers',
 			},
-			{
-				title: 'Style Guide',
-				slug: '/theme/style-guide',
-			},
-      {
-        title: 'Theme Setup',
-        slug: '/theme/theme-setup',
-      },
-      {
-        title: 'Customizing Odyssey',
-        slug: '/theme/customizing-odyssey',
-      }
 		],
 	},
 ];

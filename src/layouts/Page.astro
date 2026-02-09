@@ -1,5 +1,5 @@
 ---
-import { Header, Button, Footer } from '@components/odyssey-theme';
+import { Header, Button, Footer } from '@components/bw-components';
 import Layout from './Base.astro';
 import type { Props as BaseHeadProps } from '../components/head/BaseHead.astro';
 import Logo from '../components/Logo.astro';
@@ -21,15 +21,15 @@ const { seo } = Astro.props as Props;
 		<span slot="logo">
 			<Logo />
 		</span>
-		<Button slot="action-item" href="/theme/get-started">Get Started</Button>
+		<Button slot="action-item" href="/company/contact">Contact Us</Button>
 	</Header>
 	<div id="page">
 		<slot />
 	</div>
 	<Footer
 		slot="footer"
-		background="var(--theme-surface-1)"
-		color="var(--theme-on-surface-1)"
+		background="transparent"
+		color="var(--theme-on-bg)"
 		footerLists={footerLists}
     footerSocials={footerSocials}
 		copyrightName={settings.name}

@@ -1,7 +1,7 @@
 ---
 layout: '../../layouts/Post.astro'
 title: Theme Setup
-description: Learn how to setup Odyssey Theme's seo, logo, favicon, nav items, etc.
+description: Learn how to setup this theme's seo, logo, favicon, nav items, etc.
 ---
 
 After you've had some time to familiarize yourself with the the theme files you're probably wondering "How do I make it my own?" This guide will help you swap out titles, descriptions, logos, etc.
@@ -13,10 +13,10 @@ In the theme files you'll find a `settings.js` file under the `src/config/` fold
 
 ```js
 export default {
-  title: `Odyssey Astro Theme | A Marketing Website Theme for Startups and Businesses`,
+  title: `Zython | AI Solutions for Government Agencies`,
   description: `A simple, clean, and modern theme a startup or businesses' marketing website.`,
-  url: `https://odyssey-theme.sapling.supply`, // No trailing slash!
-  name: `Odyssey`, // The short name of the business or brand name. Used for things like the copyright in the footer.
+  url: `https://zython.com`, // No trailing slash!
+  name: `Zython`, // The short name of the business or brand name. Used for things like the copyright in the footer.
   enableThemeSwitcher: true,
 };  
 ```
@@ -28,26 +28,26 @@ The title and description fields here are used as the global defaults if one is 
 Under `src/components/` you'll see a `Logo.astro` file that should look something like this:
 
 ```astro
-<p class="odyssey-logo">Odyssey</p>
+<p class="bw-logo">Zython</p>
 
 <style>
-  .odyssey-logo {
+  .bw-logo {
     width: fit-content;
     margin: 0;
     font-family: var(--theme-font-family-serif);
     font-size: var(--font-size-md);
     color: inherit;
   }
-  .odyssey-logo:hover {
+  .bw-logo:hover {
     text-decoration: underline;
     cursor: pointer;
   }
 </style>
 ```
 
-The easiest way to swap out the Odyssey logo across the site is to replace this code with the SVG code for your company's logo or using an `<img>` tag linked to your company logo.
+The easiest way to swap out the logo across the site is to replace this code with the SVG code for your company's logo or using an `<img>` tag linked to your company logo.
 
-You should see that the Odyssey logo changes across the theme once this is updated.
+You should see that the logo changes across the theme once this is updated.
 
 If you would like more control or don't like this method of using a `<Logo>` component you will find most of the components also include a `<slot>` for the logo which will let you completely replace it.
 
@@ -115,7 +115,7 @@ export const footerSocials = [
     icon: twitterIcon,
   },
   {
-    url: 'https://github.com/treefarmstudio/odyssey-theme',
+    url: 'https://github.com/zython',
     icon: githubIcon,
   },
 ];
@@ -151,7 +151,7 @@ The title is the non-clickable title of the list and the nested items array is t
 
 ## Sitemap
 
-Odyssey Theme will automatically generate a `sitemap.xml` file for you using Astro's `@astrojs/sitemap` integration. 
+The site will automatically generate a `sitemap.xml` file for you using Astro's `@astrojs/sitemap` integration. 
 
 To setup the sitemap with the correct URLs you will need to open the `astro.config.mjs` at the base level of the theme files which should look something like this
 
@@ -162,7 +162,7 @@ import sitemap from "@astrojs/sitemap";
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://odyssey-theme.sapling.supply/',
+  site: 'https://zython.com/',
   // Your public domain, e.g.: https://my-site.dev/. Used to generate sitemaps and canonical URLs.
   sitemap: true,
   // Generate sitemap (set to "false" to disable)

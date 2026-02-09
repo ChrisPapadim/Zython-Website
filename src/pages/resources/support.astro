@@ -1,0 +1,105 @@
+---
+import { Container, TextSection } from '@components/bw-components';
+import Layout from '../../layouts/Page.astro';
+import HeroSection from '../../components/sections/heros/HeroSection.astro';
+
+const seo = {
+	title: 'Support | Zython AI',
+	description: 'Get support for Zython AI solutions. Technical support, training, and resources for government agencies.',
+};
+---
+
+<Layout {seo}>
+	<HeroSection>
+		<div slot="text-container">
+			<h1>Support</h1>
+			<p>
+				Zython provides comprehensive support for all our AI solutions. Our dedicated support team 
+				has deep expertise in government technology requirements and is committed to helping your 
+				agency succeed with our platform.
+			</p>
+		</div>
+		<picture slot="image-container">
+			<source srcset="/assets/images/bw/solutions/expert-support.webp" type="image/webp">
+			<img
+				src="/assets/images/bw/solutions/expert-support.png"
+				alt="Zython Support"
+				id="support-hero-image"
+			/>
+		</picture>
+	</HeroSection>
+	
+	<Container>
+		<TextSection narrow>
+			<h2>Expert Support for Government Agencies</h2>
+			<p>
+				We understand that government agencies have unique needs and requirements. Our support 
+				team is specially trained to work with government technology environments and understands 
+				the security, compliance, and operational challenges you face.
+			</p>
+			<p>
+				Whether you need technical assistance, training for your team, or guidance on best 
+				practices, Zython support is here to help you get the most out of our AI solutions.
+			</p>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection>
+			<h2>Support Options</h2>
+			<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Technical Support</h3>
+					<p>24/7 technical support for critical issues. Standard support available during business hours for all other inquiries.</p>
+					<p><strong>Email:</strong> <a href="mailto:support@zython.com">support@zython.com</a></p>
+					<p><strong>Phone:</strong> <a href="tel:18005551234">(800) 555-1234</a></p>
+				</div>
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Training & Onboarding</h3>
+					<p>Comprehensive training programs to help your team get up to speed quickly. Customized training available for your agency's specific needs.</p>
+				</div>
+				<div style="padding: 2rem; background-color: var(--theme-surface-1); border-radius: var(--theme-shape-radius);">
+					<h3>Documentation & Resources</h3>
+					<p>Access our complete documentation library, video tutorials, and knowledge base articles.</p>
+					<p><a href="/resources/docs">View Documentation →</a></p>
+				</div>
+			</div>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection narrow>
+			<h2>Support Tiers</h2>
+			<p>Zython offers different support tiers to meet your agency's needs:</p>
+			<ul style="line-height: 2;">
+				<li><strong>Standard Support:</strong> Business hours support with email and phone access</li>
+				<li><strong>Premium Support:</strong> Extended hours, priority response times, and dedicated account manager</li>
+				<li><strong>Enterprise Support:</strong> 24/7 support, on-site assistance, and custom SLA options</li>
+			</ul>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection narrow>
+			<h2>Contact Support</h2>
+			<p>
+				Need immediate assistance? <a href="/company/contact">Contact us</a> or reach out directly:
+			</p>
+			<p>
+				<strong>Email:</strong> <a href="mailto:support@zython.com">support@zython.com</a><br>
+				<strong>Phone:</strong> <a href="tel:18005551234">(800) 555-1234</a><br>
+				<strong>Hours:</strong> Monday - Friday, 8:00 AM - 6:00 PM EST
+			</p>
+		</TextSection>
+	</Container>
+</Layout>
+
+<style>
+	#support-hero-image {
+		width: 100%;
+		height: 100%;
+		max-height: 80vh;
+		object-fit: cover;
+		border-radius: var(--theme-shape-radius);
+	}
+</style>

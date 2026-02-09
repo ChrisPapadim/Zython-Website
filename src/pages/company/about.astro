@@ -1,47 +1,196 @@
 ---
-import { TextSection } from '@components/odyssey-theme';
+import { Icon } from 'astro-icon/components';
+import { Container, TextSection } from '@components/bw-components';
 import Layout from '../../layouts/Page.astro';
-import HeroSection from '../../components/sections/heros/HeroSection.astro';
 
 const seo = {
-	title: 'About | Astro Odyssey Theme',
-	description: 'About Page',
+	title: 'About | Zython',
+	description: 'Learn about Zython, a leading provider of AI solutions for government agencies.',
 };
 ---
 
 <Layout {seo}>
-	<HeroSection>
-		<div slot="text-container">
-			<h1>About Odyssey</h1>
-			<p>
-				Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet, nisi
-				recusandae? Quidem dignissimos nobis, dicta unde, aperiam voluptate
-				autem iste reprehenderit, aliquam ducimus illo ea ipsum qui animi sequi.
-				Numquam.
-			</p>
+	<section class="about-hero" aria-label="About Zython">
+		<div class="about-hero__inner">
+			<Container>
+				<h1 class="about-hero__title">About Zython</h1>
+				<p class="about-hero__text">
+					Zython is a trusted partner for government agencies seeking
+					cutting-edge artificial intelligence solutions. We specialize in delivering
+					secure, compliant, and efficient AI technology that empowers public sector innovation.
+				</p>
+			</Container>
 		</div>
-    <picture slot="image-container">
-      <img
-        src="/assets/images/home/classic-hero.jpg"
-        alt="Astro Odyssee"
-        id="home-hero-image"
-      />
-    </picture>
-	</HeroSection>
+	</section>
   <TextSection narrow>
     <p>
-      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Explicabo asperiores alias illo accusamus voluptatem ea cum nemo odit! Consequatur quidem quo iusto quam ea neque nisi dolorum quod, recusandae id!
-      Repudiandae, fugit labore voluptatum beatae modi omnis adipisci corrupti aut aliquid cumque inventore iure possimus doloremque iste incidunt nulla architecto. Nobis iusto sunt voluptatem necessitatibus laborum, earum doloremque fugit rerum!
+      At Zython, we understand the unique challenges government agencies face in today's digital landscape. 
+      Our team of AI experts and government technology specialists work closely with agencies to develop 
+      custom solutions that meet the highest standards of security, compliance, and performance.
     </p>
-    <p>Fugit asperiores harum consectetur sapiente deleniti. Optio enim tenetur impedit reprehenderit labore, illo eius in, consequatur odio dolore iste assumenda explicabo, nisi similique qui obcaecati possimus delectus reiciendis quod modi.</p>
+    <p>
+      We are committed to helping government agencies leverage the power of artificial intelligence to 
+      improve citizen services, streamline operations, and make data-driven decisions. Our solutions are 
+      designed with government-specific requirements in mind, ensuring full compliance with federal 
+      regulations and security standards.
+    </p>
     
     <p>
-      Vel tempore rem omnis esse officiis optio, explicabo, quod deleniti adipisci ullam cum necessitatibus eius minus vero saepe ad, dicta rerum praesentium deserunt illo itaque odio corrupti voluptatum quibusdam. Pariatur.
-      Porro neque tempore, illum eligendi deleniti iure dolorem amet magnam at dolores veniam nemo cumque aut alias repellat est dicta sit repellendus facilis officia? Minima dolorum quo ducimus adipisci perferendis.
+      Our expertise spans across multiple domains including data analytics, natural language processing, 
+      computer vision, and predictive modeling. We've successfully implemented AI solutions for agencies 
+      dealing with everything from public safety and healthcare to transportation and defense.
     </p>
     <p>
-      Quis distinctio tempora sequi sit repudiandae cumque nostrum deserunt, voluptatibus rem eum fuga modi beatae cum ullam delectus dicta atque eius nam quos corporis. Animi praesentium quae nobis. Odit, mollitia. Voluptatum, hic explicabo. Ex accusamus ipsa ea dolor commodi quas esse ipsum alias et adipisci error necessitatibus atque facere rerum ratione consequatur aspernatur repudiandae minima consectetur fuga, doloremque dolorum pariatur.
-      Ipsam error eaque velit possimus porro eum quod illo iusto officia magnam magni, beatae nisi voluptate praesentium? Saepe distinctio adipisci quas hic quae facilis? Sequi eum hic aperiam impedit minus?
+      What sets Zython apart is our deep understanding of both cutting-edge AI technology and the unique 
+      needs of government operations. We bridge the gap between innovation and practical implementation, 
+      ensuring that our solutions not only work technically but also integrate seamlessly into existing 
+      government workflows and systems.
     </p>
   </TextSection>
+
+  <Container>
+    <section class="founders-section">
+      <h2 class="founders-heading">Our Founders</h2>
+      <p class="founders-intro">
+        Zython was founded by visionary leaders with deep expertise in artificial intelligence and
+        government technology. Their combined experience and passion for public service drive our
+        mission to transform government operations through innovative AI solutions.
+      </p>
+
+      <div class="founder-block">
+        <div class="founder-meta">
+          <h3 class="founder-name">Anthony Skenter</h3>
+          <span class="founder-title">Chief Executive Officer (CEO)</span>
+          <a href="https://www.linkedin.com/in/anthony-skenter/" target="_blank" rel="noopener noreferrer" class="founder-link" title="Anthony Skenter on LinkedIn" aria-label="Anthony Skenter on LinkedIn">
+            <Icon name="mdi:linkedin" width="20" height="20" /> LinkedIn
+          </a>
+        </div>
+        <p>
+          Anthony brings a rare blend of technical expertise and industry vision to <strong>Zython</strong>. At Eutelsat OneWeb, he navigated the regulatory maze of satellite constellations, gaining hands-on experience with filings and compliance at scale.
+        </p>
+        <p>
+          He has also advised newspace startups on everything from launch logistics to spectrum strategy. With an MEng in Aerospace Engineering from Imperial College London, Anthony now leads <strong>Zython</strong>'s strategic direction, cultivates partnerships across the space and maritime sectors, and ensures our platform stays ahead of evolving global requirements.
+        </p>
+      </div>
+
+      <div class="founder-block">
+        <div class="founder-meta">
+          <h3 class="founder-name">Chris Papadimitriou</h3>
+          <span class="founder-title">Chief Operating Officer (COO)</span>
+          <a href="https://www.linkedin.com/in/chris-papadimitriou-1639b81b0/" target="_blank" rel="noopener noreferrer" class="founder-link" title="Chris Papadimitriou on LinkedIn" aria-label="Chris Papadimitriou on LinkedIn">
+            <Icon name="mdi:linkedin" width="20" height="20" /> LinkedIn
+          </a>
+        </div>
+        <p>
+          Chris is a systems thinker with a passion for operational excellence. He began his career as a systems engineer at Ocean Infinity, where he helped design remote-control systems for undersea vehicles and define technical requirements for complex engineering projects.
+        </p>
+        <p>
+          He holds an MEng in Design Engineering from Imperial College London, where his studies focused on system design, engineering, and sustainable product design and lifecycle management, including a collaboration with Phaenom on circular-economy solutions.
+        </p>
+        <p>
+          At <strong>Zython</strong>, Chris orchestrates our operational roadmap, optimizes delivery pipelines, and builds bridges with clients and partners to drive regulatory innovation.
+        </p>
+      </div>
+    </section>
+  </Container>
 </Layout>
+
+<style>
+  .about-hero {
+    padding: clamp(8rem, 15vh, 12rem) 0 clamp(4rem, 10vh, 6rem);
+    min-height: 40vh;
+  }
+
+  .about-hero__inner {
+    width: 100%;
+  }
+
+  .about-hero__title {
+    margin: 0 0 1rem 0;
+    color: var(--theme-on-bg);
+  }
+
+  .about-hero__text {
+    margin: 0;
+    max-width: 32rem;
+    line-height: 1.6;
+    color: var(--theme-on-bg);
+    opacity: 0.95;
+  }
+
+  .founders-section {
+    margin: calc(var(--section-margin) * 2) auto;
+    max-width: var(--container-max-width-narrow);
+  }
+
+  .founders-heading {
+    margin-bottom: 1rem;
+    color: var(--theme-on-bg);
+  }
+
+  .founders-intro {
+    margin-bottom: 3rem;
+    line-height: 1.6;
+    color: var(--theme-on-bg);
+    opacity: 0.9;
+  }
+
+  .founder-block {
+    margin-bottom: 3rem;
+    padding: 2rem;
+    border-radius: var(--theme-shape-radius);
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .founder-block:last-child {
+    margin-bottom: 0;
+  }
+
+  .founder-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.75rem 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .founder-name {
+    margin: 0;
+    font-size: var(--font-size-lg);
+    color: var(--theme-on-bg);
+  }
+
+  .founder-title {
+    font-size: var(--font-size-sm);
+    color: var(--theme-primary);
+    font-weight: 600;
+  }
+
+  .founder-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--theme-on-bg);
+    opacity: 0.85;
+    text-decoration: none;
+    font-size: var(--font-size-sm);
+    transition: opacity var(--theme-transition);
+  }
+
+  .founder-link:hover {
+    opacity: 1;
+  }
+
+  .founder-block p {
+    margin: 0 0 1rem 0;
+    line-height: 1.6;
+    color: var(--theme-on-bg);
+    opacity: 0.9;
+  }
+
+  .founder-block p:last-child {
+    margin-bottom: 0;
+  }
+</style>

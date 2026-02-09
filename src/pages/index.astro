@@ -1,5 +1,5 @@
 ---
-import { Container, FeatureCard } from '@components/odyssey-theme';
+import { Container, TextSection } from '@components/bw-components';
 
 import Layout from '../layouts/Page.astro';
 import HomeHeroSection from '../components/sections/heros/HomeHeroSection.astro';
@@ -8,85 +8,92 @@ import HomeHeroSection from '../components/sections/heros/HomeHeroSection.astro'
 <Layout>
 	<HomeHeroSection />
 	<Container>
-		<section class="feature-card__section">
-			<h2>Landing Pages</h2>
+		<section class="solutions-intro">
+			<h2>Our AI Solutions</h2>
 			<p>
-				Use one of our landing pages to jumpstart your website or
-				ad campaign.
+				Zython delivers cutting-edge artificial intelligence solutions designed specifically
+				for government agencies. Our comprehensive suite of AI tools empowers public sector
+				organizations to make data-driven decisions, streamline operations, and better serve citizens.
 			</p>
-			<div class="feature-card__grid">
-				<FeatureCard href="/landing-pages/landing-1" title="Landing Page 1" imgSrc="/assets/images/home/screenshots/landing-1">
-				</FeatureCard>
-				<FeatureCard href="/landing-pages/landing-2" title="Landing Page 2" imgSrc="/assets/images/home/screenshots/landing-2">
-				</FeatureCard>
-			</div>
 		</section>
 	</Container>
 
 	<Container>
-		<section class="feature-card__section">
-			<h2>Company Pages</h2>
+		<TextSection narrow>
+			<h2>Comprehensive AI Solutions for Government</h2>
 			<p>
-				Use one of our prebuilt company pages for your about page, contact page,
-				legal pages, blog posts, etc.
+				At Zython, we understand that government agencies have unique requirements when it comes
+				to artificial intelligence. Our solutions are built from the ground up with security,
+				compliance, and efficiency in mind.
 			</p>
-			<div class="feature-card__grid">
-				<FeatureCard href="/company/about" title="About Page" imgSrc="/assets/images/home/screenshots/about">
-				</FeatureCard>
-				<FeatureCard href="/company/contact" title="Contact Page" imgSrc="/assets/images/home/screenshots/contact">
-				</FeatureCard>
-				<FeatureCard href="/blog/" title="Blog Page" imgSrc="/assets/images/home/screenshots/blog">
-				</FeatureCard>
-				<FeatureCard
-					href="/blog/posts/remote-work-mental-health"
-					title="Blog Post"
-          imgSrc="/assets/images/home/screenshots/blog-post"
-				>
-				</FeatureCard>
-				<FeatureCard
-					href="/company/legal"
-					imgSrc="/assets/images/home/screenshots/legal"
-					title="Legal Page"
-				>
-				</FeatureCard>
-			</div>
-		</section>
+			<p>
+				Whether you need advanced analytics to understand citizen needs, secure data processing
+				capabilities, or AI-powered security solutions, Zython has the expertise and technology
+				to help your agency achieve its mission.
+			</p>
+		</TextSection>
 	</Container>
 
 	<Container>
-		<section class="feature-card__section">
-			<h2>Theme Pages</h2>
-			<p>Learn more about how to set up and use the Odyssey Theme.</p>
-			<div class="feature-card__grid">
-				<FeatureCard
-					href="/theme/get-started"
-					imgSrc="/assets/images/home/screenshots/get-started"
-					title="Get Started"
-				>
-				</FeatureCard>
-				<FeatureCard
-					href="/theme/style-guide"
-					imgSrc="/assets/images/home/screenshots/style-guide"
-					title="Style Guide"
-				>
-				</FeatureCard>
+		<TextSection>
+			<h2>Our Solution Categories</h2>
+			<div class="solution-categories">
+				<div class="solution-category">
+					<h3>AI Analytics</h3>
+					<p>
+						Transform raw data into actionable insights with our advanced machine learning
+						analytics platform. Make data-driven decisions that improve citizen services
+						and operational efficiency.
+					</p>
+					<p><a href="/company/contact">Learn more →</a></p>
+				</div>
+				<div class="solution-category">
+					<h3>Data Processing</h3>
+					<p>
+						Secure and efficient data processing solutions designed to handle sensitive
+						government information with the highest standards of security and compliance.
+					</p>
+					<p><a href="/company/contact">Learn more →</a></p>
+				</div>
+				<div class="solution-category">
+					<h3>Security & Compliance</h3>
+					<p>
+						AI-powered security solutions that meet government-grade requirements and ensure
+						full compliance with federal regulations and standards.
+					</p>
+					<p><a href="/company/contact">Learn more →</a></p>
+				</div>
 			</div>
-		</section>
+		</TextSection>
 	</Container>
 </Layout>
 
 <style>
-	.feature-card__section {
+	.solutions-intro {
 		margin: var(--section-margin) auto;
 	}
-	.feature-card__grid {
-		display: grid;
-		grid-template-columns: repeat(2, 1fr);
-		gap: var(--theme-grid-gap);
+
+	.solutions-intro h2 {
+		margin: 0 0 1rem 0;
+		color: var(--theme-on-bg);
 	}
-	@media (max-width: 768px) {
-		.feature-card__grid {
-			grid-template-columns: 1fr;
-		}
+
+	.solutions-intro p {
+		margin: 0;
+		max-width: 32rem;
+		line-height: 1.6;
+		color: var(--theme-on-bg);
+		opacity: 0.95;
+	}
+
+	.solution-categories {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 2rem;
+		margin-top: 2rem;
+	}
+
+	.solution-category a {
+		color: var(--theme-primary);
 	}
 </style>

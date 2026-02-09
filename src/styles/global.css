@@ -1,12 +1,18 @@
-html,
-body {
+html {
 	height: 100%;
+	background-image: url('/images/nasa-Q1p7bh3SHj8-unsplash.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
 }
 
 body {
+	height: 100%;
+	min-height: 100%;
 	max-width: 1920px;
 	margin: 0 auto;
-	background-color: var(--theme-bg);
+	background: transparent;
 	position: relative;
 }
 

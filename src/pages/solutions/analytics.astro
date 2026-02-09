@@ -1,0 +1,119 @@
+---
+import { Container, TextSection } from '@components/bw-components';
+import Layout from '../../layouts/Page.astro';
+
+const seo = {
+	title: 'AI Analytics | Zython',
+	description: 'Advanced AI analytics and insights powered by machine learning for government agencies.',
+};
+---
+
+<Layout {seo}>
+	<section class="analytics-hero" aria-label="Hero">
+		<div class="analytics-hero__overlay" aria-hidden="true" />
+		<div class="analytics-hero__inner">
+			<Container>
+				<div class="analytics-hero__text">
+					<h1>AI Analytics</h1>
+					<p>
+						Transform your agency's data into actionable insights with Zython's advanced AI analytics
+						platform. Our machine learning solutions help government agencies make data-driven
+						decisions that improve citizen services and operational efficiency.
+					</p>
+				</div>
+			</Container>
+		</div>
+	</section>
+	
+	<Container>
+		<TextSection narrow>
+			<h2>Powerful Analytics for Government</h2>
+			<p>
+				Zython's AI Analytics platform leverages cutting-edge machine learning algorithms to 
+				analyze complex government datasets, identify patterns, and generate actionable insights. 
+				Our solutions are designed specifically for the public sector, ensuring compliance with 
+				all relevant regulations while delivering powerful analytical capabilities.
+			</p>
+			<p>
+				Whether you're analyzing citizen service requests, optimizing resource allocation, or 
+				identifying trends in public health data, our AI analytics tools provide the intelligence 
+				you need to make informed decisions.
+			</p>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection>
+			<h2>Key Features</h2>
+			<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+				<div>
+					<h3>Predictive Analytics</h3>
+					<p>Forecast trends and outcomes using advanced machine learning models trained on your agency's historical data.</p>
+				</div>
+				<div>
+					<h3>Real-time Dashboards</h3>
+					<p>Monitor key metrics and KPIs in real-time with customizable dashboards tailored to your agency's needs.</p>
+				</div>
+				<div>
+					<h3>Natural Language Processing</h3>
+					<p>Extract insights from unstructured data including citizen feedback, reports, and documents.</p>
+				</div>
+				<div>
+					<h3>Compliance Reporting</h3>
+					<p>Automatically generate compliance reports that meet federal and state reporting requirements.</p>
+				</div>
+			</div>
+		</TextSection>
+	</Container>
+
+	<Container>
+		<TextSection narrow>
+			<h2>Use Cases</h2>
+			<ul style="line-height: 2;">
+				<li>Citizen service optimization and demand forecasting</li>
+				<li>Resource allocation and budget planning</li>
+				<li>Public health trend analysis and outbreak prediction</li>
+				<li>Transportation and infrastructure planning</li>
+				<li>Fraud detection and prevention</li>
+				<li>Performance metrics and outcome measurement</li>
+			</ul>
+		</TextSection>
+	</Container>
+</Layout>
+
+<style>
+	.analytics-hero {
+		position: relative;
+		width: 100%;
+		height: 100vh;
+		min-height: 100vh;
+		display: flex;
+		align-items: center;
+		background-image: url('/images/pexels-pixabay-434673.jpg');
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+	}
+	.analytics-hero__overlay {
+		position: absolute;
+		inset: 0;
+		background: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.35) 50%, transparent 100%);
+		pointer-events: none;
+	}
+	.analytics-hero__inner {
+		position: relative;
+		z-index: 1;
+		width: 100%;
+	}
+	.analytics-hero__text {
+		max-width: 28rem;
+		color: #fff;
+		text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+	}
+	.analytics-hero__text h1 {
+		color: #fff;
+	}
+	.analytics-hero__text p {
+		color: rgba(255, 255, 255, 0.95);
+	}
+</style>
